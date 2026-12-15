@@ -3645,6 +3645,7 @@ namespace KevGitChanges
                    t.Equals("bc4", StringComparison.OrdinalIgnoreCase) ||
                    t.Equals("bcomp", StringComparison.OrdinalIgnoreCase) ||
                    t.Equals("bcompare", StringComparison.OrdinalIgnoreCase) ||
+                   t.Equals("kevcompare", StringComparison.OrdinalIgnoreCase) ||
                    t.Equals("beyondcompare", StringComparison.OrdinalIgnoreCase);
         }
 
